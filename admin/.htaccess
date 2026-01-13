@@ -1,5 +1,0 @@
-RewriteEngine On
-
-RewriteCond %{REQUEST_URI} ^/ustiventory/admin
-RewriteCond %{HTTP_COOKIE} !PHPSESSID
-RewriteRule ^.*$ /ustiventory/login.html [R=302,L]
