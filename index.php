@@ -254,11 +254,11 @@ if ($response !== false) {
             <!-- Navigation Items -->
             <div class="d-flex align-items-center gap-3">
                 <a href="<?= "keranjang.php" ?>">
-                <button class="btn btn-usti d-flex align-items-center gap-2">
-                    <i class="fas fa-shopping-cart"></i>
-                    <span class="d-none d-md-inline">Keranjang</span>
-                    <span class="badge bg-dark rounded-pill" id="cart-count">0</span>
-                </button>
+                    <button class="btn btn-usti d-flex align-items-center gap-2">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="d-none d-md-inline">Keranjang</span>
+                        <span class="badge bg-dark rounded-pill" id="cart-count">0</span>
+                    </button>
                 </a>
             </div>
         </div>
@@ -283,7 +283,7 @@ if ($response !== false) {
                             <input type="text"
                                 name="search"
                                 value="<?= htmlspecialchars($search) ?>"
-                                placeholder="Cari barang (nama, kategori, atau kode barang)..."
+                                placeholder="Cari barang (nama atau kode barang)..."
                                 class="form-control form-control-lg search-box">
                             <div class="mt-3">
                                 <button type="submit" class="btn btn-usti px-4">
@@ -544,12 +544,12 @@ if ($response !== false) {
         /* Tambah ke keranjang */
         document.addEventListener('click', function(e) {
             const add_cart_btn = e.target.closest('.tambah-keranjang');
-            if (add_cart_btn){
+            if (add_cart_btn) {
                 const kode = add_cart_btn.dataset.kode;
                 const nama = add_cart_btn.dataset.nama;
                 let cart = getCart();
                 const item = cart.find(i => i.kode === kode);
-                
+
                 if (item) {
                     item.qty++;
                 } else {
